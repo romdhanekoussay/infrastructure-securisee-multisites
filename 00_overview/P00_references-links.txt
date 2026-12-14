@@ -1,0 +1,6 @@
+https://networklessons.com/ip-services/ip-nat-inside-source-vs-ip-nat-outside-source
+https://medium.com/@ihouelecaurcy/the-complete-nftables-guide-modern-linux-firewall-mastery-79fb86894d5c
+https://networklessons.com/ip-services/how-to-configure-pat-on-cisco-ios-router
+https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/sec_conn_ikevpn/configuration/xe-16-11/sec-ike-for-ipsec-vpns-xe-16-11-book/sec-key-exch-ipsec.html
+https://docs.rsyslog.com/doc/getting_started/index.html
+https://docs.rsyslog.com/doc/configuration/modules/imudp.htmlhttps://docs.rsyslog.com/doc/reference/properties/message-fromhost-ip.html
